@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "Fællesskabet UNG",
+  "short_name": "UNG",
+  "lang": "da",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "icons": [
+    {
+      "src": "ung-icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "ung-icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
